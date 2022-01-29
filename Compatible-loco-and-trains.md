@@ -16,4 +16,16 @@ Please not that the names below are extracted from RailDriver.dll and might not 
 * Class 365 DMOC A
 * Class 37 BR Blue
 * Class 47 BR Blue
-
+* Class 483 DMSO LT
+* BR Blue Class 55
+* Class 801 DPTS1
+* Dash 8 40CW
+* NYNH SD40-2 CSX
+* ETR500_FrecciaRossa_AV
+* Mi P42DC Amtrak PhV
+* Intercity Class 43
+* ICE T CabCar 411.0
+* OBB 1016
+* Personnel Carrier
+* RhB ABe 8-12 Allegra BEX EWB
+* V200 Red
