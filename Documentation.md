@@ -25,3 +25,18 @@ void loop(){
   bridge.run();
 }
 ```
+## Get and print current train speed
+```arduino
+#include <TSBridge.h>
+TSBridge bridge;
+float speed;
+
+void setup() {
+  Serial.begin(115200);
+  bridge.begin(&Serial);
+}
+void loop(){
+  bridge.run();
+  speed = bridge.kph;
+}
+```
