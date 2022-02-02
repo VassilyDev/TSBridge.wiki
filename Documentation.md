@@ -107,5 +107,5 @@ CMDFree|float|PZB cmdFree
 CMDW|float|PZB Cmd_Wachsam
 emergency|float|Activate or deactivate emergency brakes
 doorRight|float|Open/close right doors (WIP!)
-doorLeft|float|Open/close leftdoors (WIP!)
+doorLeft|float|Open/close left doors (WIP!)
 ____________________________________________________________________________________
