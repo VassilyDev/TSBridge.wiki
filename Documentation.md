@@ -87,3 +87,22 @@ PZB500|float|PZB 500
 PZB1000|float|PZB 1000
 PZBWarn|float|PZB Warning
 ____________________________________________________________________________________
+## Available commands
+**Warning!** Due to the way the library has been built, all available controls will be sent to the game. Therefore it is necessary at least to initialize even those that are not used, otherwise they will have a value of 0. For example, pantograph needs to be set 1, otherwise train won't move.
+Name|Return|Notes
+:-------|:-------:|:-----------------------------------------------:|
+throttle|float|Control the train throttle 0-1000
+brake|float|Control the train brake 0-1000
+reverser|float|Control the train reverser -1/0/1
+horn|float|Activate or deactivate horn
+wipers|float|Activate or deactivate wipers
+sander|float|Activate or deactivate sander
+pantograph|float|Activate or deactivate pantographs
+startup|float|Activate or deactivate startup
+lights|float|Activate or deactivate lights
+vigilReset|float|Reset vigil alarms
+AWSReset|float|Reset AWS alarms
+CMD40|float|PZB cmd40
+CMDFree|float|PZB cmdFree
+CMDW|float|PZB Cmd_Wachsam
+____________________________________________________________________________________
