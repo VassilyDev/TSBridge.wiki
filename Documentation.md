@@ -32,11 +32,42 @@ TSBridge bridge;
 float speed;
 
 void setup() {
-  Serial.begin(115200);
-  bridge.begin(&Serial);
+  Serial.begin();
 }
 void loop(){
   bridge.run();
   speed = bridge.kph;
+}
+```
+## Control train speed, brakes and reverser
+```arduino
+#include <TSBridge.h>
+TSBridge bridge;
+int reverserBW = 4;
+int reverserFW = 5;
+int io_throttle = A1;
+int io_brake = A0;
+
+void setup() {
+  Serial.begin();
+  pinMode(reverserFW, INPUT_PULLUP);
+  pinMode(reverserBW, INPUT_PULLUP);
+}
+void loop(){
+  bridge.run();
+  // Throttle and brake
+  int temp = analogRead(io_throttle);
+  bridge.throttle = (float)map(temp, 0, 1024, 1000, 0);
+  temp = analogRead(io_brake);
+  bridge.brake = (float)map(temp, 0, 1024, 0, 1000);
+  if(digitalRead(reverserFW) == LOW){
+    bridge.reverser = 1.0;
+  }
+  if(digitalRead(reverserBW) == LOW){
+    bridge.reverser = -1.0;
+  }
+  if((digitalRead(reverserFW) == HIGH)&&(digitalRead(reverserBW) == HIGH)){
+    bridge.reverser = 0.0;
+  }
 }
 ```
