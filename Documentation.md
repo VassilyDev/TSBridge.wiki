@@ -79,4 +79,11 @@ kph|float|Train speed in KPH
 ammeter|float|Train current consumption
 vigilAlarm|float|Vigi alarm
 AWS|float|AWS alarm
+PZB40|float|PZB 40
+PZB55|float|PZB 55
+PZB70|float|PZB 70
+PZB85|float|PZB 85
+PZB500|float|PZB 500
+PZB1000|float|PZB 1000
+PZBWarn|float|PZB Warning
 ____________________________________________________________________________________
