@@ -5,10 +5,10 @@
 #include <TSBridge.h>
 TSBridge bridge;
 void setup() {
-bridge.begin();
+  bridge.begin();
 }
 void loop(){
-bridge.run();
+  bridge.run();
 }
 ```
 
