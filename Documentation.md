@@ -72,3 +72,11 @@ void loop(){
   }
 }
 ```
+## Available properties
+Name|Return|Notes
+:-------|:-------:|:-----------------------------------------------:|
+kph|float|Train speed in KPH
+ammeter|float|Train current consumption
+vigilAlarm|float|Vigi alarm
+AWS|float|AWS alarm
+____________________________________________________________________________________
