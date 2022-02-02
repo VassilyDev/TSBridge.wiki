@@ -89,7 +89,7 @@ PZBWarn|float|PZB Warning
 ____________________________________________________________________________________
 ## Available commands
 **Warning!** Due to the way the library has been built, all available controls will be sent to the game. Therefore it is necessary at least to initialize even those that are not used, otherwise they will have a value of 0. For example, pantograph needs to be set 1, otherwise train won't move.
-Name|Return|Notes
+Name|Value|Notes
 :-------|:-------:|:-----------------------------------------------:|
 throttle|float|Control the train throttle 0-1000
 brake|float|Control the train brake 0-1000
@@ -105,4 +105,7 @@ AWSReset|float|Reset AWS alarms
 CMD40|float|PZB cmd40
 CMDFree|float|PZB cmdFree
 CMDW|float|PZB Cmd_Wachsam
+emergency|float|Activate or deactivate emergency brakes
+doorRight|float|Open/close right doors (WIP!)
+doorLeft|float|Open/close leftdoors (WIP!)
 ____________________________________________________________________________________
