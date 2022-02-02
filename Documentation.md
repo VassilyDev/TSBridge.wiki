@@ -1,6 +1,7 @@
 # Functions
 
-## Base project
+## Base sketch
+Please note that bridge.run() has to be called really fast, please do not use delay() inside your loop.
 ```arduino
 #include <TSBridge.h>
 TSBridge bridge;
@@ -11,9 +12,16 @@ void loop(){
   bridge.run();
 }
 ```
-
-## Setup
+## Base sketch - custom serial port
+Useful when using other serial ports or adapters. Always use 115200 baud rate.
 ```arduino
-CAN.begin(bitrate);
+#include <TSBridge.h>
+TSBridge bridge;
+void setup() {
+  Serial.begin(115200);
+  bridge.begin(&Serial);
+}
+void loop(){
+  bridge.run();
+}
 ```
- * `bitrate` - bit rate in bits per seconds (bps) (`1000E3`, `500E3`, `250E3`, `200E3`, `125E3`, `100E3`, `80E3`, `50E3`, `40E3`, `20E3`, `10E3`, `5E3`)
