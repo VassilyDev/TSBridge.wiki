@@ -58,24 +58,25 @@ void loop(){
   bridge.run();
   // Throttle and brake
   int temp = analogRead(io_throttle);
-  bridge.throttle = (float)map(temp, 0, 1024, 1000, 0);
+  bridge.setThrottle((float)map(temp, 0, 1024, 0, 1000));
   temp = analogRead(io_brake);
-  bridge.brake = (float)map(temp, 0, 1024, 0, 1000);
-  if(digitalRead(reverserFW) == LOW){
-    bridge.reverser = 1.0;
+  bridge.setBrakes((float)map(temp, 0, 1024, 0, 1000));
+  // Reverser
+  if (digitalRead(reverserFW) == LOW) {
+    bridge.setReverser(1.0);
   }
-  if(digitalRead(reverserBW) == LOW){
-    bridge.reverser = -1.0;
+  if (digitalRead(reverserBW) == LOW) {
+    bridge.setReverser(-1.0);
   }
-  if((digitalRead(reverserFW) == HIGH)&&(digitalRead(reverserBW) == HIGH)){
-    bridge.reverser = 0.0;
+  if ((digitalRead(reverserFW) == HIGH) && (digitalRead(reverserBW) == HIGH)) {
+    bridge.setReverser(0.0);
   }
 }
 ```
 ## Available properties
 Name|Return|Notes
 :-------|:-------:|:-----------------------------------------------:|
-kph|float|Train speed in KPH
+kph|float|Train speed in KPH or MPH
 ammeter|float|Train current consumption
 vigilAlarm|float|Vigi alarm
 AWS|float|AWS alarm
@@ -91,21 +92,18 @@ ________________________________________________________________________________
 **Warning!** Due to the way the library has been built, all available controls will be sent to the game. Therefore it is necessary at least to initialize even those that are not used, otherwise they will have a value of 0. For example, pantograph needs to be set 1, otherwise train won't move.
 Name|Value|Notes
 :-------|:-------:|:-----------------------------------------------:|
-throttle|float|Control the train throttle 0-1000
-brake|float|Control the train brake 0-1000
-reverser|float|Control the train reverser -1/0/1
-horn|float|Activate or deactivate horn
-wipers|float|Activate or deactivate wipers
-sander|float|Activate or deactivate sander
-pantograph|float|Activate or deactivate pantographs
-startup|float|Activate or deactivate startup
-lights|float|Activate or deactivate lights
-vigilReset|float|Reset vigil alarms
-AWSReset|float|Reset AWS alarms
-CMD40|float|PZB cmd40
-CMDFree|float|PZB cmdFree
-CMDW|float|PZB Cmd_Wachsam
-emergency|float|Activate or deactivate emergency brakes
-doorRight|float|Open/close right doors (WIP!)
-doorLeft|float|Open/close left doors (WIP!)
+setThrottle|float|Control the train throttle 0-1000
+setBrakes|float|Control the train brake 0-1000
+setReverser|float|Control the train reverser -1/0/1
+setHorn|int|Activate or deactivate horn
+setSander|int|Activate or deactivate sander
+setPantograph|int|Activate or deactivate pantographs
+setStartup|int|Activate or deactivate startup
+setLights|int|Activate or deactivate lights
+setVigilReset|int|Reset vigil alarms
+setAwsReset|int|Reset AWS alarms
+setCMD40|int|PZB cmd40
+setCMDFree|int|PZB cmdFree
+setCMDW|int|PZB Cmd_Wachsam
+setEmergency|int|Activate or deactivate emergency brakes
 ____________________________________________________________________________________
