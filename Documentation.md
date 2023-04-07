@@ -89,7 +89,6 @@ PZB1000|float|PZB 1000
 PZBWarn|float|PZB Warning
 ____________________________________________________________________________________
 ## Available commands
-**Warning!** Due to the way the library has been built, all available controls will be sent to the game. Therefore it is necessary at least to initialize even those that are not used, otherwise they will have a value of 0. For example, pantograph needs to be set 1, otherwise train won't move.
 Name|Value|Notes
 :-------|:-------:|:-----------------------------------------------:|
 setThrottle|float|Control the train throttle 0-1000
