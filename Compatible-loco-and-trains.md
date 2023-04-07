@@ -3,6 +3,7 @@ Please not that the names below are extracted from RailDriver.dll and might not 
 ## Compatible trains
 * ICE3 A
 * DB BR 426a
+* DB BR 426b
 * MA DB Baureihe 101
 * 0-4-0ST Invincible
 * 7F Engine
