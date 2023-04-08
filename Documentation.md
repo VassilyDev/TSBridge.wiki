@@ -1,7 +1,7 @@
 # Functions
 
 ## Base sketch
-Please note that bridge.run() has to be called really fast, please do not use delay() inside your loop.
+Please note that bridge.run() has to be called really fast, please do not use big delay() inside your loop.
 ```arduino
 #include <TSBridge.h>
 TSBridge bridge;
