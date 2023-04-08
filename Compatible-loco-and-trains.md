@@ -1,6 +1,7 @@
 This project aims to be compatible with the highest number of loco and trains possible. I don't own all of the TS DLCs so community contribution is highly appreciated.
 Please not that the names below are extracted from RailDriver.dll and might not be the real-world name of the cab.
 ## Compatible trains
+* ICE2
 * ICE3 A
 * DB BR 426a
 * DB BR 426b
