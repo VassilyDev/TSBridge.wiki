@@ -39,10 +39,13 @@ Please not that the names below are extracted from RailDriver.dll and might not 
 * Mi P42DC Amtrak PhV
 * Intercity Class 43
 * ICE T CabCar 411.0
+* BR407 End wagon 1.Class (407.0 EW01)
+* BR407 End wagon 2.Class (407.0 EW01)
 * OBB 1016
 * Personnel Carrier
 * RhB ABe 8-12 Allegra BEX EWB
 * V200 Red
-Non compatible for the moment. Need some rework regarding the throttle
+
+**Non compatible for the moment. Need some rework regarding the throttle**
 * [FC] Class 68 ScotRail
 * Class 801 DPTS1
