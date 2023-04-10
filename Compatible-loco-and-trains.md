@@ -1,6 +1,7 @@
 This project aims to be compatible with the highest number of loco and trains possible. I don't own all of the TS DLCs so community contribution is highly appreciated.
 Please not that the names below are extracted from RailDriver.dll and might not be the real-world name of the cab.
 ## Compatible trains
+* [FC] A4 Union of South Africa
 * ICE2
 * ICE3 A
 * DB BR 426a
@@ -9,7 +10,7 @@ Please not that the names below are extracted from RailDriver.dll and might not 
 * 0-4-0ST Invincible
 * 7F Engine
 * ACS-64 Amtrak
-* Acela PowerCar
+* Acela PowerCar  -- Some glitches with the headlights
 * DB Baureihe 101
 * BR294
 * Black 5
