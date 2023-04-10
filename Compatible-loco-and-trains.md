@@ -1,6 +1,7 @@
 This project aims to be compatible with the highest number of loco and trains possible. I don't own all of the TS DLCs so community contribution is highly appreciated.
 Please not that the names below are extracted from RailDriver.dll and might not be the real-world name of the cab.
 ## Compatible trains
+* 
 * [HUD]CSX GenSet NRE 3GS-21B 
 * [FC] A4 Union of South Africa
 * ICE2
@@ -16,6 +17,7 @@ Please not that the names below are extracted from RailDriver.dll and might not 
 * BR294 Engine
 * Black5 Engine
 * Class 101 DMBS Regional
+* Class 158 DMCL Scotrail
 * Class166 DMOCL
 * Class 365 DMOC A
 * Class 37 BR Blue
