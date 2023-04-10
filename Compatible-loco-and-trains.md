@@ -11,6 +11,8 @@ Please not that the names below are extracted from RailDriver.dll and might not 
 * GR-BR151 002-3
 * MA DB Baureihe 101
 * DB Baureihe 101 Engine
+* HH DB Baureihe 101 Engine
+* HH BR294 Engine
 * 0-4-0ST Invincible
 * 7F Engine
 * ACS-64 Amtrak
