@@ -19,6 +19,7 @@ Please not that the names below are extracted from RailDriver.dll and might not 
 * Class 101 DMBS Regional
 * Class 158 DMCL Scotrail
 * Class166 DMOCL
+* [FC] Class170 DMOCL Scotrail -- The bell sounds itself at some points, not sure if this is a problem with the library
 * Class170 DMOSLB SP -- The bell sounds itself at some points, not sure if this is a problem with the library
 * Class 365 DMOC A
 * Class 37 BR Blue
