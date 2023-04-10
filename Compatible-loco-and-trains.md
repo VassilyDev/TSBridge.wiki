@@ -40,7 +40,7 @@ Please not that the names below are extracted from RailDriver.dll and might not 
 * Intercity Class 43
 * ICE T CabCar 411.0
 * BR407 End wagon 1.Class (407.0 EW01)
-* BR407 End wagon 2.Class (407.0 EW01)
+* BR407 End wagon 2.Class (407.5 EW08)
 * OBB 1016
 * Personnel Carrier
 * RhB ABe 8-12 Allegra BEX EWB
