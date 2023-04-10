@@ -11,7 +11,7 @@ Please not that the names below are extracted from RailDriver.dll and might not 
 * 7F Engine
 * ACS-64 Amtrak
 * Acela PowerCar  -- Some glitches with the headlights
-* DB Baureihe 101
+* DB Baureihe 101 Engine
 * BR294
 * Black 5
 * Class 101 DMBS Regional
