@@ -24,6 +24,10 @@ Please not that the names below are extracted from RailDriver.dll and might not 
 * Class 365 DMOC A
 * Class 37 BR Blue
 * Class 47 BR Blue
+* Class 47 InterCity S
+* Class 47 Large Logo
+* Class 47 Rail Express
+* Class 47 Triple Grey
 * Class 483 DMSO LT
 * BR Blue Class 55
 * Class 801 DPTS1
