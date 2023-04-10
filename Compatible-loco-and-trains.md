@@ -1,19 +1,20 @@
 This project aims to be compatible with the highest number of loco and trains possible. I don't own all of the TS DLCs so community contribution is highly appreciated.
 Please not that the names below are extracted from RailDriver.dll and might not be the real-world name of the cab.
 ## Compatible trains
-* 
 * [HUD]CSX GenSet NRE 3GS-21B 
 * [FC] A4 Union of South Africa
 * ICE2
 * ICE3 A
 * DB BR 426a
 * DB BR 426b
+* GR-BR143
+* GR-BR151 002-3
 * MA DB Baureihe 101
+* DB Baureihe 101 Engine
 * 0-4-0ST Invincible
 * 7F Engine
 * ACS-64 Amtrak
 * Acela PowerCar  -- Some glitches with the headlights
-* DB Baureihe 101 Engine
 * BR294 Engine
 * Black5 Engine
 * Class 101 DMBS Regional
@@ -30,7 +31,6 @@ Please not that the names below are extracted from RailDriver.dll and might not 
 * Class 47 Triple Grey
 * Class 483 DMSO LT
 * BR Blue Class 55
-* Class 801 DPTS1
 * Dash 8 40CW
 * NYNH SD40-2 CSX
 * ETR500_FrecciaRossa_AV
@@ -41,3 +41,6 @@ Please not that the names below are extracted from RailDriver.dll and might not 
 * Personnel Carrier
 * RhB ABe 8-12 Allegra BEX EWB
 * V200 Red
+Non compatible for the moment. Need some rework regarding the throttle
+* [FC] Class 68 ScotRail
+* Class 801 DPTS1
